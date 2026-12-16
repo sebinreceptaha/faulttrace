@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="tr" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <title>Hata Yakalayıcı Demo</title>
+</head>
+<body class="min-h-screen bg-white text-neutral-900 antialiased dark:bg-neutral-950 dark:text-neutral-100">
+  <div class="fixed right-4 top-4 flex gap-2">
+    <button
+      id="info-btn"
+      title="Hata Yakalayıcı son 30 saniyeyi sessizce kaydeder, hassas veriler redakte edilir."
+      class="flex h-9 w-9 items-center justify-center rounded-full border border-neutral-300 text-neutral-500 transition hover:bg-neutral-100 hover:text-neutral-700 dark:border-neutral-700 dark:text-neutral-400 dark:hover:bg-neutral-800 dark:hover:text-neutral-200"
+    >
+      <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="9" />
+        <line x1="12" y1="11" x2="12" y2="16.5" />
+        <circle cx="12" cy="7.5" r="0.75" fill="currentColor" stroke="none" />
+      </svg>
+    </button>
+    <button
+      id="theme-btn"
+      title="Açık / koyu tema"
+      class="flex h-9 w-9 items-center justify-center rounded-full border border-neutral-300 text-neutral-500 transition hover:bg-neutral-100 hover:text-neutral-700 dark:border-neutral-700 dark:text-neutral-400 dark:hover:bg-neutral-800 dark:hover:text-neutral-200"
+    >
+      <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="4.5" />
+        <line x1="12" y1="2.5" x2="12" y2="4.5" />
+        <line x1="12" y1="19.5" x2="12" y2="21.5" />
+        <line x1="4.2" y1="4.2" x2="5.6" y2="5.6" />
+        <line x1="18.4" y1="18.4" x2="19.8" y2="19.8" />
+        <line x1="2.5" y1="12" x2="4.5" y2="12" />
+        <line x1="19.5" y1="12" x2="21.5" y2="12" />
+        <line x1="4.2" y1="19.8" x2="5.6" y2="18.4" />
+        <line x1="18.4" y1="5.6" x2="19.8" y2="4.2" />
+      </svg>
+    </button>
+  </div>
+
+  <div class="mx-auto max-w-xl px-6 py-16">
+    <div class="mb-2 flex items-center gap-2">
+      <span class="text-lg font-semibold tracking-tight">Hata Yakalayıcı</span>
+      <span class="rounded-full bg-neutral-100 px-2 py-0.5 text-xs font-medium text-neutral-500 dark:bg-neutral-800 dark:text-neutral-400">Demo</span>
+    </div>
+    <p class="mb-8 text-sm text-neutral-500 dark:text-neutral-400">
+      Birkaç saniye gezin (yaz, tıkla), sonra hata tetikleyin. Son 30 saniye otomatik yakalanır.
+    </p>
+
+    <div class="space-y-4 rounded-xl border border-neutral-200 bg-neutral-50 p-5 dark:border-neutral-800 dark:bg-neutral-900">
+      <input
+        id="name-input"
+        type="text"
+        placeholder="adın (password yazarsan redakte olur)"
+        class="w-full rounded-md border border-neutral-300 bg-white px-3 py-2 text-sm text-neutral-900 placeholder-neutral-400 outline-none focus:border-amber-600 dark:border-neutral-700 dark:bg-neutral-950 dark:text-neutral-100 dark:placeholder-neutral-600"
+      />
+      <div class="flex flex-wrap gap-2">
+        <button id="fetch-btn" class="rounded-md bg-sky-500/10 px-3 py-2 text-sm font-medium text-sky-600 transition hover:bg-sky-500/20 dark:bg-sky-500/15 dark:text-sky-400 dark:hover:bg-sky-500/25">
+          /api/user çağır
+        </button>
+        <button id="error-btn" class="rounded-md bg-rose-500/10 px-3 py-2 text-sm font-medium text-rose-600 transition hover:bg-rose-500/20 dark:bg-rose-500/15 dark:text-rose-400 dark:hover:bg-rose-500/25">
+          Hata tetikle (crash)
+        </button>
+        <button id="download-btn" class="rounded-md bg-neutral-200 px-3 py-2 text-sm font-medium text-neutral-700 transition hover:bg-neutral-300 dark:bg-neutral-800 dark:text-neutral-200 dark:hover:bg-neutral-700">
+          Şimdi indir
+        </button>
+      </div>
+    </div>
+
+    <p id="log" class="mt-4 text-sm text-neutral-500 dark:text-neutral-500"></p>
+  </div>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

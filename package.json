@@ -1,0 +1,13 @@
+{
+  "name": "hata-yakalayici",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build:recorder": "npm run build -w packages/recorder",
+    "dev:player": "npm run dev -w packages/player",
+    "build:player": "npm run build -w packages/player",
+    "dev:demo": "npm run dev -w packages/demo"
+  }
+}

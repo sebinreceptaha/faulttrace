@@ -1,0 +1,16 @@
+{
+  "name": "@hata-yakalayici/recorder",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "rrweb": "^2.0.0-alpha.17"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0"
+  }
+}

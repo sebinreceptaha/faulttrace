@@ -1,0 +1,100 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* rrweb-player ships a fixed white/purple control bar; adapt it to our blue + dark/light theme. */
+.rr-player {
+  background: transparent !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  float: none !important;
+  max-width: 100% !important;
+}
+
+.rr-controller {
+  height: 64px !important;
+  background: #f8fafc !important;
+  border-top: 1px solid #e5e7eb !important;
+  border-radius: 0 !important;
+}
+.dark .rr-controller {
+  background: #27272a !important;
+  border-top: 1px solid #3f3f46 !important;
+}
+
+.rr-timeline__time {
+  color: #71717a !important;
+  font-size: 12px !important;
+}
+.dark .rr-timeline__time {
+  color: #d4d4d8 !important;
+}
+
+.rr-progress {
+  height: 6px !important;
+  background: #e4e4e7 !important;
+  border: none !important;
+}
+.dark .rr-progress {
+  background: #3f3f46 !important;
+}
+.rr-progress__step {
+  background: #fde68a !important;
+}
+.dark .rr-progress__step {
+  background: #b45309 !important;
+}
+.rr-progress__handler {
+  width: 14px !important;
+  height: 14px !important;
+  top: 3px !important;
+  background: #d97706 !important;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.rr-controller__btns {
+  gap: 2px;
+  border-radius: 9999px;
+  background: rgba(0, 0, 0, 0.04);
+  padding: 2px 6px;
+}
+.dark .rr-controller__btns {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.rr-controller__btns button {
+  color: #52525b !important;
+}
+.dark .rr-controller__btns button {
+  color: #e4e4e7 !important;
+}
+.rr-controller__btns button.active {
+  color: #fff !important;
+  background: #d97706 !important;
+}
+.rr-controller__btns button:active {
+  background: #fef3c7 !important;
+}
+.dark .rr-controller__btns button:active {
+  background: #3f3f46 !important;
+}
+
+.rr-controller .label {
+  color: #52525b !important;
+  font-size: 12px !important;
+}
+.dark .rr-controller .label {
+  color: #e4e4e7 !important;
+}
+
+.switch label:before {
+  background: rgba(217, 119, 6, 0.5) !important;
+}
+.switch input[type="checkbox"]:checked + label:before {
+  background: #d97706 !important;
+}
+.replayer-mouse:after {
+  background: #d97706 !important;
+}
+.replayer-mouse.touch-device.touch-active {
+  border-color: #d97706 !important;
+}
