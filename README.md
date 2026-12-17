@@ -1,4 +1,4 @@
-# Hata Yakalayici
+# Hata Yakalayici (FaultTrace)
 
 Bir web sitesinde hata oluştuğunda, hataya kadar geçen son 30 saniyeyi
 kullanıcının cihazında sessizce kaydeden, otomatik olarak site sahibine
