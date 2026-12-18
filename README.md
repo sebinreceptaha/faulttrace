@@ -123,3 +123,7 @@ Supabase'e gönderim, pano ve kaydı yeniden oynatma. "Hatalı veriyi
 geliştiricinin elle düzeltip o andan devam ettirerek test etmesi"
 özelliği (sahte ağ yanıtlarıyla müdahale edip kaydedilen durumdan devam
 ettirme) kapsamlı bir v2 hedefi olarak planlanıyor, MVP'ye dahil değil.
+
+## Lisans
+
+MIT. Ayrıntılar için [LICENSE](LICENSE) dosyasına bakın.
