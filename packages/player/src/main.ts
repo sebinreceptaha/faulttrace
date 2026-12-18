@@ -259,7 +259,7 @@ function showPlayer(snapshot: ReplaySnapshot, meta: Omit<ReportRow, "id" | "capt
   playerUrlEl.textContent = meta.page_url ?? "";
   playerTimeEl.textContent = new Date(meta.received_at).toLocaleString();
   playerAgentEl.textContent = parseBrowser(meta.user_agent);
-  playerNetworkCountEl.textContent = `${snapshot.networkEvents.length} network çağrısı`;
+  playerNetworkCountEl.textContent = `${snapshot.networkEvents.length} ağ çağrısı`;
 
   dropzoneEl.classList.add("hidden");
   playerHeaderEl.classList.remove("hidden");
@@ -305,7 +305,7 @@ const METHOD_COLORS: Record<string, string> = {
 function renderNetworkLog(events: NetworkEvent[]): void {
   networkEl.innerHTML = "";
   if (!events.length) {
-    networkEl.innerHTML = `<p class="py-6 text-center text-neutral-500 dark:text-neutral-600">Bu kayıtta network çağrısı yok.</p>`;
+    networkEl.innerHTML = `<p class="py-6 text-center text-neutral-500 dark:text-neutral-600">Bu kayıtta ağ çağrısı yok.</p>`;
     return;
   }
 
