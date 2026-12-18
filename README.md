@@ -113,7 +113,7 @@ npm install
 npm run build:recorder
 ```
 
-`baslat.bat` demo (5191) ve player (5190) sunucularını açıp tarayıcı
+`start.bat` demo (5191) ve player (5190) sunucularını açıp tarayıcı
 sekmelerini otomatik başlatır.
 
 ## Yol haritası
