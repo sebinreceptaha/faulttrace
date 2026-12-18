@@ -64,7 +64,7 @@ async function handleFile(file: File): Promise<void> {
     const text = await file.text();
     snapshot = JSON.parse(text);
   } catch {
-    alert("Dosya okunamadı: geçerli bir Hata Yakalayıcı JSON kaydı değil.");
+    alert("Dosya okunamadı: geçerli bir FaultTrace JSON kaydı değil.");
     return;
   }
   selectedId = null;
